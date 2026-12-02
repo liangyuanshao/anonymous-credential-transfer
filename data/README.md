@@ -2,9 +2,8 @@
 
 A Lightweight Single-Show Anonymous Credential Scheme Supporting Anonymous Transfer
 
-Authors, in manuscript order: Yuanshao Liang, Hui Li, Wenhui Hu, Fuli Jiang, and Naixing Wu.
 
-This dataset contains the data underlying Figures 2–5 and Table III of the associated manuscript. Version: 1.0.0. Repository: Zenodo.
+This dataset contains the data underlying Figures 2–5 and Table III of the associated manuscript. Version: 1.0.0. Repository: anonymous review copy.
 
 The data, sanitized metadata, and documentation are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0); scripts/verify.py is licensed under MIT. The full license texts are in LICENSE-DATA.txt and LICENSE-CODE.txt. The separate licenses apply to those respective file scopes.
 
@@ -171,4 +170,4 @@ Environment files retain measured hardware/software settings, timing windows, so
 
 For each copied file, the manifest records its original project-relative path, original SHA-256, public SHA-256, size, and transformation note. No CSV content was changed except the explicit selection into the new Table III CSV. Original raw-file hashes in the processed files therefore remain directly verifiable.
 
-For attribution, use the five authors in the order shown above and the dataset title in CITATION.cff. LICENSE-DATA.txt reproduces the complete CC BY 4.0 legal code from Creative Commons; LICENSE-CODE.txt contains the MIT text from SPDX with its copyright placeholders filled. The manifest records the license-source URLs and hashes.
+The review-copy CITATION.cff withholds author identities; use the final citation after review. LICENSE-DATA.txt reproduces the complete CC BY 4.0 legal code from Creative Commons; LICENSE-CODE.txt contains the MIT text from SPDX with its copyright placeholders filled. The manifest records the license-source URLs and hashes.

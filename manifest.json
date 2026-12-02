@@ -13,14 +13,19 @@
       "sha256": "e7fb271742292c5e8cde2f740beb071cf3abbb44a5d58acf26f3dc5e0b1be82b"
     },
     {
+      "path": "ANONYMIZATION.md",
+      "bytes": 1644,
+      "sha256": "611c4a81f6bb4f651143be0e56a86b7e6df99870f71eb709dc457173e5d5dde3"
+    },
+    {
       "path": "CITATION.cff",
-      "bytes": 1119,
-      "sha256": "5eb4fdf5c88fb6df71eb8175285e4bd747a16f7de68647fba91ada8a73f762ce"
+      "bytes": 682,
+      "sha256": "29feeea6468348d1958784d505c9237feb8b54270c2268d33d52deb4b07a66e1"
     },
     {
       "path": "data/CITATION.cff",
-      "bytes": 810,
-      "sha256": "f55079e1b8e2e2c3956b304830f57a2f1ca3db35a81de19a0bf9ea76b1dbcb1a"
+      "bytes": 602,
+      "sha256": "44934c7b2c11955c8dfbbd3e8ab73c050c68f5c8789513deb3dc1a66bff66285"
     },
     {
       "path": "data/data/processed/figure_2_issuance.csv",
@@ -134,8 +139,8 @@
     },
     {
       "path": "data/manifest.json",
-      "bytes": 21143,
-      "sha256": "d3dc40b09a6b5904c5c66d4eeb298726f136f1ce40c0dc45f87213a0809226b4"
+      "bytes": 21593,
+      "sha256": "205311372c33bc7e244326c057a89f5a8fc5d6d05d6b2e5d3faf953019a688f3"
     },
     {
       "path": "data/metadata/attribute-scale-20261109.environment.json",
@@ -174,8 +179,8 @@
     },
     {
       "path": "data/README.md",
-      "bytes": 16820,
-      "sha256": "de1f44ae1efb838c40d77ceac9f927cc122c35e43d3ab0bee85a970b4528b584"
+      "bytes": 16734,
+      "sha256": "b26ab06fb3fb7385341e6d0f282f22107a240e5bb47bb2d71a9863b3cca12e1a"
     },
     {
       "path": "data/scripts/verify.py",
@@ -185,7 +190,7 @@
     {
       "path": "data/SHA256SUMS",
       "bytes": 3668,
-      "sha256": "3dd34b0a8a8ac4698ef5778f5d5da17c09a384f2b84f481c25db0d17ba73b87e"
+      "sha256": "ad2ada5a0983cf90136404e1f5c2a1643fc435d29169e688c0f8bef03f5a0f7a"
     },
     {
       "path": "LICENSE-CODE.txt",
@@ -199,8 +204,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10400,
-      "sha256": "87f31dde7fcee8fbb1d02d08756ece12fef072ea196ee6be7556e76183e0fcc9"
+      "bytes": 10613,
+      "sha256": "8eef72c6675ddde065da1a4b56159ae152c45f090d8266c8820cdced60340f8d"
     },
     {
       "path": "source/current/baselines/acl/acl.hpp",
@@ -594,8 +599,8 @@
     },
     {
       "path": "使用说明.md",
-      "bytes": 4077,
-      "sha256": "499972be592a74eb0639d777c4aff81fd7c73934f753decc80481756602ca515"
+      "bytes": 3999,
+      "sha256": "803d168af226bafb39899b5fa74fc65529a89dcd2b988c1c2a0d25ab2aff7d2c"
     }
   ],
   "excluded": [
@@ -610,5 +615,11 @@
     "data": "CC-BY-4.0",
     "dependencies": "respective upstream licenses"
   },
-  "snapshot_map": "source/snapshots.json"
+  "snapshot_map": "source/snapshots.json",
+  "review_copy": {
+    "anonymized": true,
+    "historical_source_archives_byte_preserved": true,
+    "current_implementation_byte_preserved": true,
+    "all_numeric_csvs_byte_preserved": true
+  }
 }

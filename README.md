@@ -1,12 +1,12 @@
 # Anonymous credential transfer — reproducibility package
 
-Version: **1.0.0**
+Version: **1.0.0** (anonymous review copy)
+
+Author identities and the identifying repository URL are withheld for double-blind review. See [ANONYMIZATION.md](ANONYMIZATION.md) for the exact scope of redaction and validation.
 
 Associated manuscript: **A Lightweight Single-Show Anonymous Credential Scheme Supporting Anonymous Transfer**.
 
-Authors, in manuscript order: Yuanshao Liang, Hui Li, Wenhui Hu, Fuli Jiang, and Naixing Wu.
 
-Repository: https://github.com/liangyuanshao/anonymous-credential-transfer
 
 [中文使用说明](使用说明.md)
 
@@ -16,7 +16,7 @@ This repository supplies the benchmark implementation, preserved measured-source
 
 | Path | Purpose |
 | --- | --- |
-| `data/` | Original and processed CSVs, sanitized measurement metadata, data dictionary, and the standard-library numerical verifier. Its 34 files are preserved byte for byte from the separately prepared data package. |
+| `data/` | Original and processed CSVs, sanitized measurement metadata, data dictionary, and the standard-library numerical verifier. Numerical CSVs and measurement-environment records are byte-preserved; review-copy documentation and package inventories are anonymized. |
 | `source/current/` | Current authored C++ implementation, local baseline implementations, tests, parameters, and original build/analysis scripts. |
 | `source/measured/` | Five distinct source archives from the six recorded measurement runs. The n=16/n=32 utilization source archives are identical and stored once. |
 | `source/snapshots.json` | Figure/table-to-source mapping, archive hashes, recorded environment files and native entry points. |
@@ -114,4 +114,4 @@ The package excludes virtual environments, build outputs, git history, downloade
 
 Authored code, including the baseline reproductions and helper scripts, is provided under **MIT** ([LICENSE-CODE.txt](LICENSE-CODE.txt)). Data, sanitized measurement metadata and data documentation are under **CC BY 4.0** ([LICENSE-DATA.txt](LICENSE-DATA.txt)). Third-party libraries retain their upstream licenses; they are not relabeled as MIT by this package. See the dependency distributions for their complete notices. The two license scopes are also documented in `data/README.md`.
 
-Use [CITATION.cff](CITATION.cff) for the five-author order and release version. No DOI or publication acceptance is claimed in this local release candidate.
+[CITATION.cff](CITATION.cff) withholds author identities during double-blind review. No DOI or publication acceptance is claimed in this local release candidate.

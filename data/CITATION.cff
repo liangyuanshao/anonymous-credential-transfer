@@ -5,16 +5,7 @@ title: "Experimental data for A Lightweight Single-Show Anonymous Credential Sch
 version: "1.0.0"
 license: CC-BY-4.0
 authors:
-  - family-names: Liang
-    given-names: Yuanshao
-  - family-names: Li
-    given-names: Hui
-  - family-names: Hu
-    given-names: Wenhui
-  - family-names: Jiang
-    given-names: Fuli
-  - family-names: Wu
-    given-names: Naixing
+  - name: "Anonymous Authors"
 abstract: >-
   Experimental measurements and numerical verification for Figures 2–5 and
   Table III. Data and documentation are licensed under CC BY 4.0; the

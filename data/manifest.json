@@ -3,15 +3,11 @@
   "release_status": "release-candidate",
   "version": "1.0.0",
   "prepared_on": "2026-11-24",
-  "intended_repository": "Zenodo",
+  "intended_repository": "Anonymous review artifact",
   "paper": {
     "title": "A Lightweight Single-Show Anonymous Credential Scheme Supporting Anonymous Transfer",
     "authors": [
-      "Yuanshao Liang",
-      "Hui Li",
-      "Wenhui Hu",
-      "Fuli Jiang",
-      "Naixing Wu"
+      "Anonymous Authors"
     ]
   },
   "scope": "Figure 2-5 and Table III measurement data and numerical verification; no protocol implementation or measured-source snapshots.",
@@ -96,8 +92,9 @@
     {
       "path": "CITATION.cff",
       "kind": "citation",
-      "bytes": 810,
-      "sha256": "f55079e1b8e2e2c3956b304830f57a2f1ca3db35a81de19a0bf9ea76b1dbcb1a"
+      "bytes": 602,
+      "sha256": "44934c7b2c11955c8dfbbd3e8ab73c050c68f5c8789513deb3dc1a66bff66285",
+      "transformation": " Anonymous review: author identities removed from documentation; numerical contents unchanged."
     },
     {
       "path": "LICENSE-CODE.txt",
@@ -120,8 +117,9 @@
     {
       "path": "README.md",
       "kind": "documentation",
-      "bytes": 16820,
-      "sha256": "de1f44ae1efb838c40d77ceac9f927cc122c35e43d3ab0bee85a970b4528b584"
+      "bytes": 16734,
+      "sha256": "b26ab06fb3fb7385341e6d0f282f22107a240e5bb47bb2d71a9863b3cca12e1a",
+      "transformation": " Anonymous review: author identities removed from documentation; numerical contents unchanged."
     },
     {
       "path": "data/processed/figure_2_issuance.csv",
@@ -414,5 +412,11 @@
       "file": "LICENSE-CODE.txt",
       "source_url": "https://spdx.org/licenses/MIT.txt"
     }
+  },
+  "review_copy": {
+    "anonymized": true,
+    "numeric_csvs_byte_preserved": true,
+    "measurement_environment_records_byte_preserved": true,
+    "note": "Authorship documentation and package inventories are redacted only for double-blind review."
   }
 }
