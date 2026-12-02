@@ -18,9 +18,49 @@
       "sha256": "5eb4fdf5c88fb6df71eb8175285e4bd747a16f7de68647fba91ada8a73f762ce"
     },
     {
+      "path": "LICENSE-CODE.txt",
+      "bytes": 1101,
+      "sha256": "1df258ce29e9f857b7f9ff225d21fffb0c096276e817d084fbf4c8fe6c79ec7a"
+    },
+    {
+      "path": "LICENSE-DATA.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2754,
+      "sha256": "418c545c00de57084d5405dc818b2de8518930666499bc9c0065c07ed511dc65"
+    },
+    {
+      "path": "REPRODUCING.md",
+      "bytes": 9763,
+      "sha256": "4f8bfcc10790d405b3e14b7a956304c0cfdec01d4d88578ed705b1902f2d10ab"
+    },
+    {
       "path": "data/CITATION.cff",
       "bytes": 810,
       "sha256": "f55079e1b8e2e2c3956b304830f57a2f1ca3db35a81de19a0bf9ea76b1dbcb1a"
+    },
+    {
+      "path": "data/LICENSE-CODE.txt",
+      "bytes": 1075,
+      "sha256": "8889d8051fb593345eb234feb0ee5129756ed692b237d1c1db3fda0de81387ed"
+    },
+    {
+      "path": "data/LICENSE-DATA.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 16820,
+      "sha256": "de1f44ae1efb838c40d77ceac9f927cc122c35e43d3ab0bee85a970b4528b584"
+    },
+    {
+      "path": "data/SHA256SUMS",
+      "bytes": 3668,
+      "sha256": "3dd34b0a8a8ac4698ef5778f5d5da17c09a384f2b84f481c25db0d17ba73b87e"
     },
     {
       "path": "data/data/processed/figure_2_issuance.csv",
@@ -123,16 +163,6 @@
       "sha256": "a4de10a92340c9ece756dc9b57a8ed5b3730424fb347a2000f888efff4a3e9d7"
     },
     {
-      "path": "data/LICENSE-CODE.txt",
-      "bytes": 1075,
-      "sha256": "8889d8051fb593345eb234feb0ee5129756ed692b237d1c1db3fda0de81387ed"
-    },
-    {
-      "path": "data/LICENSE-DATA.txt",
-      "bytes": 18657,
-      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
-    },
-    {
       "path": "data/manifest.json",
       "bytes": 21143,
       "sha256": "d3dc40b09a6b5904c5c66d4eeb298726f136f1ce40c0dc45f87213a0809226b4"
@@ -173,34 +203,24 @@
       "sha256": "7bf0fdf38c117f05cd11a1459d684c73c1bf3c87a4d4d89ea43faba092cec22c"
     },
     {
-      "path": "data/README.md",
-      "bytes": 16820,
-      "sha256": "de1f44ae1efb838c40d77ceac9f927cc122c35e43d3ab0bee85a970b4528b584"
-    },
-    {
       "path": "data/scripts/verify.py",
       "bytes": 21455,
       "sha256": "499d01f1d9cbf40ff7505faf94db2f3a1026b329e4cf49115659e01a84a76244"
     },
     {
-      "path": "data/SHA256SUMS",
-      "bytes": 3668,
-      "sha256": "3dd34b0a8a8ac4698ef5778f5d5da17c09a384f2b84f481c25db0d17ba73b87e"
+      "path": "source/current/CMakeLists.txt",
+      "bytes": 5079,
+      "sha256": "4f155e0c592f848bb9ebb2ea7beeecb38b1cbcf1507c8c0917bb7b725f236179"
     },
     {
-      "path": "LICENSE-CODE.txt",
+      "path": "source/current/LICENSE",
       "bytes": 1101,
       "sha256": "1df258ce29e9f857b7f9ff225d21fffb0c096276e817d084fbf4c8fe6c79ec7a"
     },
     {
-      "path": "LICENSE-DATA.txt",
-      "bytes": 18657,
-      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
-    },
-    {
-      "path": "README.md",
-      "bytes": 10400,
-      "sha256": "87f31dde7fcee8fbb1d02d08756ece12fef072ea196ee6be7556e76183e0fcc9"
+      "path": "source/current/baselines/acl/README.md",
+      "bytes": 1296,
+      "sha256": "78951ad0288b898c501030c6ae3dff1277ce8c7d0ce9b91a7b8674b2f9f27ce3"
     },
     {
       "path": "source/current/baselines/acl/acl.hpp",
@@ -213,9 +233,9 @@
       "sha256": "6f8e03481f2606f01a3c3173087f250147945570535291dcba7b00f7011772ed"
     },
     {
-      "path": "source/current/baselines/acl/README.md",
-      "bytes": 1296,
-      "sha256": "78951ad0288b898c501030c6ae3dff1277ce8c7d0ce9b91a7b8674b2f9f27ce3"
+      "path": "source/current/baselines/chan_yuen_2022/README.md",
+      "bytes": 4044,
+      "sha256": "685908d91db96f138ff2d0752cdb5b0fef912b6c4c02dd3f679e66eaa0a0311f"
     },
     {
       "path": "source/current/baselines/chan_yuen_2022/chan_yuen.hpp",
@@ -238,24 +258,19 @@
       "sha256": "28197e998683c18958ed7855c214a3bca0df6a255b86a9cda7dc9572e04f954c"
     },
     {
-      "path": "source/current/baselines/chan_yuen_2022/README.md",
-      "bytes": 4044,
-      "sha256": "685908d91db96f138ff2d0752cdb5b0fef912b6c4c02dd3f679e66eaa0a0311f"
-    },
-    {
       "path": "source/current/baselines/protocol_checks.hpp",
       "bytes": 3703,
       "sha256": "c7ac6bf7b691ff3d182a87cb77392b2c4c10c1ec06a57918562fee2eff515dac"
     },
     {
-      "path": "source/current/baselines/uprove/main.cpp",
-      "bytes": 299,
-      "sha256": "c8db152d1f8b8b45bdb188a59170b91298f2917fa2e44876038bb96e4339bf49"
-    },
-    {
       "path": "source/current/baselines/uprove/README.md",
       "bytes": 2827,
       "sha256": "c9743d53d4f569ae5f00201fe142e4a1a2cf9739fb3b8478bdac74e70c880409"
+    },
+    {
+      "path": "source/current/baselines/uprove/main.cpp",
+      "bytes": 299,
+      "sha256": "c8db152d1f8b8b45bdb188a59170b91298f2917fa2e44876038bb96e4339bf49"
     },
     {
       "path": "source/current/baselines/uprove/runtime-package-lock.json",
@@ -276,11 +291,6 @@
       "path": "source/current/baselines/uprove/upstream-manifest.json",
       "bytes": 5463,
       "sha256": "179d96292fc4172e96cf2132fd28f28a08940b39492858a9023fabb0c44619e0"
-    },
-    {
-      "path": "source/current/CMakeLists.txt",
-      "bytes": 5079,
-      "sha256": "4f155e0c592f848bb9ebb2ea7beeecb38b1cbcf1507c8c0917bb7b725f236179"
     },
     {
       "path": "source/current/historical-docs/additional-baselines.md",
@@ -311,11 +321,6 @@
       "path": "source/current/historical-docs/third-party.md",
       "bytes": 1845,
       "sha256": "a70c226e77289c171ace482119cb9117f4f45e27fbdb656f5551b1a19b105806"
-    },
-    {
-      "path": "source/current/LICENSE",
-      "bytes": 1101,
-      "sha256": "1df258ce29e9f857b7f9ff225d21fffb0c096276e817d084fbf4c8fe6c79ec7a"
     },
     {
       "path": "source/current/parameters/type-f.param",
@@ -594,8 +599,8 @@
     },
     {
       "path": "使用说明.md",
-      "bytes": 4077,
-      "sha256": "499972be592a74eb0639d777c4aff81fd7c73934f753decc80481756602ca515"
+      "bytes": 2077,
+      "sha256": "d16164e2dfdf5ae279ebc883bb28ef45b9d270ab603d5667d79ed22e3d225f90"
     }
   ],
   "excluded": [
