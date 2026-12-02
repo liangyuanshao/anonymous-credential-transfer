@@ -20,7 +20,7 @@ environment records. No numerical data or cryptographic algorithm was modified.
 The bundled standard-library verifier checks the preserved numerical results and
 all package and measured-source hashes. It does not compile benchmarks, perform a
 clean-machine installation, or rerun the full timing experiments. Previously
-recorded small execution checks in the README describe the original release's
+recorded small execution checks in REPRODUCING.md describe the original release's
 validation, not new anonymous-copy benchmark runs.
 
 The original authorship citation will be restored in a named release after review.
